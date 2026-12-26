@@ -31,6 +31,8 @@
 ばいも	白墨	固有人他	Strinova
 あいか	アイカ	固有人他	Strinova
 ふらぐらんす	フラグランス	固有人他	Strinova
+うしお	汐	固有人他	Strinova
+のの	ノノ	固有人他	Strinova
 !! 晶原体
 しょうげんたい	晶原体	固有名詞	Strinova
 ばくれつのようま	爆裂の妖魔	固有人他	Strinova
